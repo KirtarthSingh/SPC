@@ -9,7 +9,7 @@ int main()
     float LACMarks;
 
     printf("Enter your name: \n");
-    scanf(" %s", &name);
+    scanf(" %s", name);
 
     printf("Enter your age: \n");
     scanf("%d", &age);
