@@ -1,28 +1,26 @@
 #include <stdio.h>
+#include <math.h>
 
 int main()
 {
-    int a = 28, b = 65, c = 42;
-    int largest;
+    float u, a, t, b, c, p;
+    float V, S, T, H;
 
-    largest = (a > b) ? ((a > c) ? a : c) :
-                        ((b > c) ? b : c);
+    printf("Enter values of u, a, t, b, c and p:\n");
+    scanf("%f %f %f %f %f %f", &u, &a, &t, &b, &c, &p);
 
-    printf("Numbers are: %d, %d, %d\n", a, b, c);
-    printf("Maximum number = %d\n", largest);
+    V = u + a * t;
 
-    float value = a;
-    printf("\nInteger to Float = %.2f\n", value);
+    S = u * t + 0.5 * a * t * t;
 
-    int converted = (int)45.89;
-    printf("Float to Integer = %d\n", converted);
+    T = 2 * a + sqrt(b) + 9 * c;
 
-    char letter = (char)66;
-    printf("Integer to Character = %c\n", letter);
+    H = sqrt(b * b + p * p);
 
-    char alphabet = 'C';
-    int asciiValue = (int)alphabet;
-    printf("Character to Integer = %d\n", asciiValue);
+    printf("\nV = %.2f\n", V);
+    printf("S = %.2f\n", S);
+    printf("T = %.2f\n", T);
+    printf("H = %.2f\n", H);
 
     return 0;
 }
