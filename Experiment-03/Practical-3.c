@@ -1,5 +1,5 @@
 #include <stdio.h>
-#define pi 2.14 // Defines the value; pi = 2.14 globally
+#define pi 3.14 // Defines the value; pi = 3.14 globally
 
 int main()
 {
