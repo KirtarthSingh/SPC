@@ -14,20 +14,26 @@ int main()
 
         if (i == 6)
         {
-            printf("\nJumping to label using goto at i = 6...\n");
-            goto end_loop;
-        }
-
-        if (i == 8)
-        {
-            break;
+            printf("\nStopping first loop at i = 6 using break.\n");
+            break; 
         }
 
         printf("%d ", i);
     }
 
-end_loop:
-    printf("Exited the loop cleanly.\n");
+    for (int j = 1; j <= 5; j++)
+    {
+        if (j == 3)
+        {
+            printf("\nJumping to label at j = 3 using goto...\n");
+            goto end_program; 
+        }
+
+        printf("%d ", j);
+    }
+
+end_program:
+    printf("Exited cleanly via goto.\n");
 
     return 0;
 }
