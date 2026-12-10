@@ -9,7 +9,7 @@ int main()
     printf("a - b  = %d\n", a - b);
     printf("a * b  = %d\n", a * b);
     printf("a / b  = %d\n", a / b);
-    printf("a % b  = %d\n", a % b);
+    printf("a %% b  = %d\n", a % b);
 
     printf(" RELATIONAL OPERATORS\n");
     printf("a > b   = %d\n", a > b);
